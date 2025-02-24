@@ -1,5 +1,3 @@
-# Milestones
-
 Our Surviving Mars plan is split into five major milestones. Each milestone focuses on a distinct phase of colony development. By organizing tasks under these milestones, we can track our progress step by step.
 
 ---
