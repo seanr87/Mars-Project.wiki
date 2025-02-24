@@ -7,7 +7,7 @@ Welcome to the **Mars-Project** Wiki! This repository is all about having fun wh
 
 2. **Getting Started**  
    - **Check the Issues tab** to see what we’re currently working on: dome construction, terraforming plans, resource management, and so on.  
-   - **Take a look at our [Import Issues Script Overview](./Import_Issues_Overview)** if you’d like to quickly create multiple issues from a CSV file.
+   - **Take a look at our [Import Issues Script Overview](https://github.com/seanr87/Mars-Project/wiki/Overview-of-the-Import-script)** if you’d like to quickly create multiple issues from a CSV file.
 
 3. **Milestones**  
    - We’ve divided our colony progress into five major phases:
