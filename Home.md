@@ -16,7 +16,17 @@ Welcome to the **Mars-Project** Wiki! This repository is all about having fun wh
      5. Endgame or “Victory”  
    - For more information, check out the [Milestones](./Milestones) page.
 
-4. **Why Use GitHub?**  
-   - We enjoy using Issue tracking, Kanban boards, and version control as a fun way to organize our Surviving Mars strategy.
+## Timelines & Future Updates
+
+Please note that the **Start/Target Dates** we’ve assigned for each milestone are mostly placeholders. We plan to refine these timelines in a future release as our colony’s needs and priorities evolve.
+
+### Project Roadmaps
+
+To see how these milestones (and individual tasks) fit into our overall schedule, check out our GitHub Project views:
+
+- [**Milestones Roadmap (Overall Progress)**](https://github.com/users/seanr87/projects/4/views/1)  
+- [**Individual Tasks Roadmap (Detailed Tasks)**](https://github.com/users/seanr87/projects/4/views/2)
+
+Both roadmaps help visualize our progress in a Gantt-like chart, so we can stay on top of key milestones and sub-issues as our Martian colony grows.
 
 Enjoy your journey to a self-sufficient Martian colony!
