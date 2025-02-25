@@ -1,3 +1,5 @@
+# # All content was created by ChatGPT o1 with minimal editing
+
 Welcome to the **Mars-Project** Wiki! This repository is all about having fun while using GitHub to plan a **Surviving Mars** campaign. Here’s a quick overview:
 
 1. **Purpose**  
